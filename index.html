@@ -24,12 +24,11 @@
       </button>
 
       <nav class="main-nav" id="primary-navigation" aria-label="Main navigation">
-        <a href="#story">The story</a>
         <a href="#residences">Residences</a>
         <a href="#location">Location</a>
       </nav>
 
-      <a class="header-cta" href="#enquire">
+      <a class="header-cta" href="#enquire" data-enquiry-open aria-haspopup="dialog">
         <span>Enquire now</span>
         <span aria-hidden="true">↗</span>
       </a>
@@ -42,14 +41,14 @@
           <p class="hero-overline">Godrej Skyshore · Mumbai</p>
           <h1 id="hero-title">Wake up to<br><em>more horizon.</em></h1>
           <p class="hero-description">A new coastal address, imagined for a wider way of living.</p>
-          <a class="text-link" href="#story">Discover the story <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#residences">Explore the residences <span aria-hidden="true">↗</span></a>
         </div>
 
         <div class="hero-visual">
           <img
             class="hero-image"
-            src="./assets/skyshore-sunset.jpg"
-            alt="Godrej Skyshore beside the sea at sunset"
+            src="./assets/skyshore-towers.jpg"
+            alt="Godrej Skyshore towers overlooking the Mumbai coastline at dusk"
             fetchpriority="high"
           >
           <div class="hero-seal" aria-hidden="true"><span>A NEW WAY</span><strong>to see<br>Mumbai</strong></div>
@@ -106,48 +105,6 @@
         </aside>
       </section>
 
-      <section class="legacy-strip" aria-label="Godrej Properties legacy">
-        <div class="legacy-intro">
-          <span class="eyebrow">A name to believe in</span>
-          <p>Shaped by a <em>128-year</em> legacy.</p>
-        </div>
-        <div class="legacy-stat">
-          <strong>35</strong>
-          <span>years of legacy</span>
-        </div>
-        <div class="legacy-stat">
-          <strong>119<span>+</span></strong>
-          <span>projects</span>
-        </div>
-        <div class="legacy-stat">
-          <strong>15</strong>
-          <span>cities</span>
-        </div>
-        <div class="legacy-stat">
-          <strong>85,000<span>+</span></strong>
-          <span>families</span>
-        </div>
-      </section>
-
-      <section class="story-section section-wrap" id="story">
-        <div class="section-heading">
-          <p class="eyebrow"><span class="eyebrow-line"></span> An address with a point of view</p>
-          <h2>More than a view.<br><em>A feeling.</em></h2>
-        </div>
-        <div class="story-body">
-          <p>Shaped by hands that know the city, Godrej Skyshore brings a considered new perspective to Mumbai’s coastline.</p>
-          <a class="dark-link" href="#residences">Explore the residences <span aria-hidden="true">↗</span></a>
-        </div>
-        <figure class="story-image image-frame">
-          <img src="./assets/skyshore-towers.jpg" alt="Godrej Skyshore towers rising above the Mumbai coastline" loading="lazy">
-          <figcaption><span>THE SKYSHORE PERSPECTIVE</span><span>01 — 03</span></figcaption>
-        </figure>
-        <div class="story-caption">
-          <span class="caption-mark" aria-hidden="true">✳</span>
-          <p>Room to pause.<br><em>Space to see further.</em></p>
-        </div>
-      </section>
-
       <section class="residences-section" id="residences">
         <div class="section-wrap">
           <div class="residences-heading">
@@ -191,7 +148,7 @@
       <section class="closing-cta">
         <p class="eyebrow">GODREJ SKYSHORE · MUMBAI</p>
         <h2>Begin with a <em>conversation.</em></h2>
-        <a class="light-button" href="#enquire">Register your interest <span aria-hidden="true">↗</span></a>
+        <a class="light-button" href="#enquire" data-enquiry-open aria-haspopup="dialog">Register your interest <span aria-hidden="true">↗</span></a>
       </section>
     </main>
 
@@ -202,5 +159,10 @@
       <p>Images are for representational purposes only. Project details are subject to change.</p>
       <a href="./FINAL_Docket_Godrej%20Skyshore%20Aug%2025.pdf" target="_blank" rel="noreferrer">Project brochure ↗</a>
     </footer>
+
+    <dialog class="enquiry-dialog" id="enquiry-dialog" aria-labelledby="form-title">
+      <button class="enquiry-dialog-close" type="button" aria-label="Close enquiry form">&times;</button>
+      <div id="enquiry-dialog-content"></div>
+    </dialog>
   </body>
 </html>
